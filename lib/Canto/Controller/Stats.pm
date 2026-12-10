@@ -89,7 +89,7 @@ sub annotation : Local {
   $st->{title} = "PomBase literature curation statistics - $db_creation_datetime";
   $st->{template} = 'stats/annotation.mhtml';
 
-  if (!$ENV{CANTO_DEBUG}) {
+  if (0 && !$ENV{CANTO_DEBUG}) {
     $c->cache_page(60*60*3-30);  # just under 3 hours
   }
 }
