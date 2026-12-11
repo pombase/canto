@@ -8,10 +8,13 @@
         <div class="col-md-8">
           <h1>Welcome to Canto</h1>
           <p>
-Canto is an online Curation tool to enable researchers to curate genetic and
-molecular data from their publications for data sharing. Originally created
-for the fission yeast community, Canto is configurable for use with other
-species.
+Canto is an online tool to enable researchers to curate genetic and
+molecular experimental results from their publications for
+<a href="https://www.gofair.foundation/fair-principles">FAIR</a> data
+sharing.  It is developed and maintained by
+<a href="https://www.pombase.org">PomBase</a>
+and is fully configurable for use with other organisms.
+
 <span class="curs-contact-page-link"><& contact.mhtml, link_text => 'Questions? Contact the Canto team...' &></span>
           </p>
         </div>
