@@ -137,9 +137,7 @@ my $proc = sub {
 
         $update_count++;
 
-#        warn 'new data: ', Dumper([$data]);
-
-#            $annotation->update();
+        $annotation->update();
 
       } else {
         die "no match for $name\n";
