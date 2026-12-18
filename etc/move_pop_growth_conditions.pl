@@ -1,7 +1,7 @@
 #!/usr/bin/env perl
 
-# find FYPO terms that end in "low temperature" or "high temperature"
-# replace the term then and the temperature as a condition
+# find FYPO terms that end in "low temperature" or "high temperature",
+# replace the term then add the temperature as a condition
 
 use strict;
 use warnings;
@@ -119,10 +119,6 @@ my $proc = sub {
       if (my $name_cond = $name =~ /at ((low|high) temperature)/) {
         my $name_cond_part = $1;
         my $name_cond_id = $condition_terms{$name_cond_part};
-
-        use Data::Dumper;
-        $Data::Dumper::Maxdepth = 3;
-#        warn 'old data: ', Dumper([$data]);
 
         if (grep { $_ eq $name_cond_id } @current_conditions) {
           warn qq|$curs_key: "$name" annotation already has condition "$name_cond_part", changed name to "$parent_name"\n|;
